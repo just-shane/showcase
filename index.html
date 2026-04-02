@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shane | Manufacturing × Software × AI</title>
+    <meta name="description" content="Portfolio of Shane — building at the intersection of manufacturing, software engineering, and artificial intelligence. CNC kinematic engines, physics simulators, factory data pipelines, and open-source tools.">
+    <link rel="canonical" href="https://just-shane.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://just-shane.com/">
+    <meta property="og:title" content="Shane | Manufacturing × Software × AI">
+    <meta property="og:description" content="Building things that build things. CNC kinematic engines, browser-based physics simulators, factory data pipelines, and open-source tools for people who make real stuff.">
+    <meta property="og:site_name" content="just-shane.com">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shane | Manufacturing × Software × AI">
+    <meta name="twitter:description" content="Building things that build things. CNC kinematic engines, physics simulators, factory data pipelines, and open-source tools.">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#08090d">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Ambient background -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__brand">
+                <span class="nav__logo">S</span>
+                <span class="nav__name">Shane</span>
+            </a>
+            <div class="nav__links">
+                <a href="#projects" class="nav__link">Projects</a>
+                <a href="#forge" class="nav__link">The Forge</a>
+                <a href="#exploration" class="nav__link">Exploration</a>
+                <a href="https://github.com/just-shane" class="nav__link nav__link--github" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero__content">
+            <div class="hero__badge">Manufacturing × Software × AI</div>
+            <h1 class="hero__title">
+                <span class="hero__line hero__line--1">Building things</span>
+                <span class="hero__line hero__line--2">that <em>build</em> things.</span>
+            </h1>
+            <p class="hero__sub">
+                CNC kinematic engines. Physics simulators in the browser. 
+                Factory data pipelines. Open-source tools for people who make real stuff.
+            </p>
+            <div class="hero__cta">
+                <a href="#projects" class="btn btn--primary">View Projects</a>
+                <a href="https://github.com/just-shane" target="_blank" rel="noopener" class="btn btn--ghost">GitHub ↗</a>
+            </div>
+        </div>
+        <div class="hero__scroll" aria-hidden="true">
+            <div class="hero__scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Featured Projects -->
+    <section class="section" id="projects">
+        <div class="section__header">
+            <span class="section__label">01</span>
+            <h2 class="section__title">Featured Projects</h2>
+            <p class="section__desc">Flagship work — from kinematic math engines to browser-based physics.</p>
+        </div>
+
+        <div class="featured-grid">
+
+            <!-- TLK -->
+            <article class="card card--featured card--wide" data-reveal>
+                <div class="card__accent card__accent--cyan"></div>
+                <div class="card__body">
+                    <div class="card__meta">
+                        <span class="card__tag card__tag--cyan">Flagship</span>
+                        <span class="card__tag">C# / F# / Python</span>
+                    </div>
+                    <h3 class="card__title">Toolpath Logic Kernel</h3>
+                    <p class="card__desc">
+                        Open-source, node-based CAM interface and kinematic math engine. Replaces bloated 3D CAD 
+                        environments with a visual state-machine dataflow. Designed natively for AI integration 
+                        using structured JSON as a bridge between conversational intent and deterministic machine code.
+                    </p>
+                    <div class="card__stack">
+                        <span>Node Graph UI</span>
+                        <span>Kinematic Engine</span>
+                        <span>AI Layer</span>
+                        <span>JSON Schema</span>
+                    </div>
+                    <div class="card__links">
+                        <a href="https://github.com/just-shane/toolpath-logic-kernel" target="_blank" rel="noopener" class="card__link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            Source
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- StringForge -->
+            <article class="card card--featured" data-reveal>
+                <div class="card__accent card__accent--violet"></div>
+                <div class="card__body">
+                    <div class="card__meta">
+                        <span class="card__tag card__tag--violet">Live</span>
+                        <span class="card__tag">React / TypeScript</span>
+                    </div>
+                    <h3 class="card__title">StringForge</h3>
+                    <p class="card__desc">
+                        Archery bowstring & arrow physics simulator running in the browser. Real-time 
+                        visualization, PWA installable, 181 tests passing. Built with React 19, Vite, and Zustand.
+                    </p>
+                    <div class="card__stack">
+                        <span>React 19</span>
+                        <span>Vite</span>
+                        <span>Zustand</span>
+                        <span>PWA</span>
+                    </div>
+                    <div class="card__links">
+                        <a href="https://stringforge.io" target="_blank" rel="noopener" class="card__link card__link--live">
+                            <span class="card__live-dot"></span> Live Site
+                        </a>
+                        <a href="https://github.com/just-shane/stringforge" target="_blank" rel="noopener" class="card__link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            Source
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BulletForge -->
+            <article class="card card--featured" data-reveal>
+                <div class="card__accent card__accent--amber"></div>
+                <div class="card__body">
+                    <div class="card__meta">
+                        <span class="card__tag card__tag--amber">In Progress</span>
+                        <span class="card__tag">React / TypeScript</span>
+                    </div>
+                    <h3 class="card__title">BulletForge</h3>
+                    <p class="card__desc">
+                        Browser-based ballistics calculator and reloading simulator. RK4 integration with G1 & G7 
+                        drag models — full trajectory solutions from muzzle to transonic, instantly.
+                    </p>
+                    <div class="card__stack">
+                        <span>React 19</span>
+                        <span>Runge-Kutta</span>
+                        <span>G1/G7 Drag</span>
+                        <span>Vite</span>
+                    </div>
+                    <div class="card__links">
+                        <a href="https://github.com/just-shane/bulletforge" target="_blank" rel="noopener" class="card__link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            Source
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- TLK Quoting Engine -->
+            <article class="card card--featured" data-reveal>
+                <div class="card__accent card__accent--green"></div>
+                <div class="card__body">
+                    <div class="card__meta">
+                        <span class="card__tag card__tag--green">Enterprise</span>
+                        <span class="card__tag">C# / .NET</span>
+                    </div>
+                    <h3 class="card__title">TLK Quoting Engine</h3>
+                    <p class="card__desc">
+                        Automated CNC quoting system built as a pre-production bridge on the TLK architecture. 
+                        Taps into the validated JSON timeline between the C# ingestion engine and G-code post processor.
+                    </p>
+                    <div class="card__stack">
+                        <span>C#</span>
+                        <span>F# State Machine</span>
+                        <span>NuGet</span>
+                        <span>CI/CD</span>
+                    </div>
+                    <div class="card__links">
+                        <a href="https://github.com/just-shane/tlk-quoting-engine" target="_blank" rel="noopener" class="card__link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            Source
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- The Forge — Manufacturing & Integration Tools -->
+    <section class="section" id="forge">
+        <div class="section__header">
+            <span class="section__label">02</span>
+            <h2 class="section__title">The Forge</h2>
+            <p class="section__desc">Manufacturing integrations, factory tools, and internal utilities.</p>
+        </div>
+
+        <div class="tools-grid">
+
+            <!-- Plex API -->
+            <article class="card card--tool" data-reveal>
+                <div class="card__icon">⚙️</div>
+                <h3 class="card__title">Plex API Integration</h3>
+                <p class="card__desc">
+                    Automated sync between Autodesk Fusion 360 tool libraries and Plex Manufacturing Cloud. 
+                    Daily scheduled pipeline — Fusion JSON → REST API → Plex inventory & workcenter documents.
+                </p>
+                <div class="card__stack">
+                    <span>Python</span>
+                    <span>REST API</span>
+                    <span>Plex MFG</span>
+                </div>
+                <a href="https://github.com/just-shane/plex-api" target="_blank" rel="noopener" class="card__link card__link--inline">View on GitHub ↗</a>
+            </article>
+
+            <!-- G5 Tool Manager -->
+            <article class="card card--tool" data-reveal>
+                <div class="card__icon">🔧</div>
+                <h3 class="card__title">G5 Tool Manager</h3>
+                <p class="card__desc">
+                    Tool library viewer for Autodesk Fusion. Multi-library support, smart filtering, 
+                    advanced search, sortable columns, and export-to-JSON — built for Grace Engineering.
+                </p>
+                <div class="card__stack">
+                    <span>JavaScript</span>
+                    <span>Fusion 360</span>
+                    <span>JSON</span>
+                </div>
+                <a href="https://github.com/just-shane/g5-tool-manager" target="_blank" rel="noopener" class="card__link card__link--inline">View on GitHub ↗</a>
+            </article>
+
+            <!-- Takt Editor -->
+            <article class="card card--tool" data-reveal>
+                <div class="card__icon">📐</div>
+                <h3 class="card__title">Takt Editor</h3>
+                <p class="card__desc">
+                    Multi-channel G-code synchronization editor. Side-by-side diff view powered by Monaco, 
+                    built for dual-spindle / dual-turret CNC verification.
+                </p>
+                <div class="card__stack">
+                    <span>JavaScript</span>
+                    <span>Monaco Editor</span>
+                    <span>G-Code</span>
+                </div>
+                <a href="https://github.com/just-shane/takt-editor" target="_blank" rel="noopener" class="card__link card__link--inline">View on GitHub ↗</a>
+            </article>
+
+            <!-- St. Clair Hosting -->
+            <article class="card card--tool" data-reveal>
+                <div class="card__icon">🌐</div>
+                <h3 class="card__title">St. Clair Hosting</h3>
+                <p class="card__desc">
+                    Managed web hosting and email for local businesses. No call centers, no bloat — fast, 
+                    private infrastructure run by a local engineer out of St. Clair, MI.
+                </p>
+                <div class="card__stack">
+                    <span>VPS</span>
+                    <span>NVMe</span>
+                    <span>SSL/CDN</span>
+                </div>
+                <a href="https://stclairhosting.com" target="_blank" rel="noopener" class="card__link card__link--inline card__link--live">
+                    <span class="card__live-dot"></span> stclairhosting.com ↗
+                </a>
+            </article>
+
+            <!-- AutoSensorControl -->
+            <article class="card card--tool" data-reveal>
+                <div class="card__icon">📡</div>
+                <h3 class="card__title">AutoSensorControl</h3>
+                <p class="card__desc">
+                    Sensor control and automation project for industrial applications.
+                </p>
+                <div class="card__stack">
+                    <span>Web</span>
+                    <span>Automation</span>
+                </div>
+                <a href="https://github.com/just-shane/autosensorcontrol.com" target="_blank" rel="noopener" class="card__link card__link--inline">View on GitHub ↗</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Exploration & Learning -->
+    <section class="section" id="exploration">
+        <div class="section__header">
+            <span class="section__label">03</span>
+            <h2 class="section__title">Exploration</h2>
+            <p class="section__desc">Forks, deep-dives, and learning repos. Things I study, break apart, and learn from.</p>
+        </div>
+
+        <div class="explore-grid">
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">MTConnect C++ Agent</h3>
+                <p class="card__desc">Fork — complete C++ implementation of the MTConnect HTTP server standard for factory device data.</p>
+                <a href="https://github.com/just-shane/just-cppagent" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">DataWave</h3>
+                <p class="card__desc">Fork — NSA's Java-based ingest and query framework built on Apache Accumulo for fast, secure data access.</p>
+                <a href="https://github.com/just-shane/just-datawave" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">Ghidra</h3>
+                <p class="card__desc">Fork — NSA's software reverse engineering framework. Disassembly, decompilation, and analysis across platforms.</p>
+                <a href="https://github.com/just-shane/just-ghidra" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">Ladder99</h3>
+                <p class="card__desc">Fork — open-source pipeline transferring factory device data to databases and visualizations via MTConnect.</p>
+                <a href="https://github.com/just-shane/just-ladder99" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">ASL ML Immersion</h3>
+                <p class="card__desc">Google Cloud's Advanced Solutions Lab — Vertex AI notebooks covering DNN, CNN, RNN, transformers, and MLOps.</p>
+                <a href="https://github.com/just-shane/asl-ml-immersion" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">WoWHelper</h3>
+                <p class="card__desc">World of Warcraft companion utility.</p>
+                <a href="https://github.com/just-shane/WoWHelper" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">CB 3D Portfolio</h3>
+                <p class="card__desc">Creative portfolio starter built with Next.js, Three.js, and Tailwind CSS.</p>
+                <a href="https://github.com/just-shane/CB_3d_portfolio" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+            <article class="card card--explore" data-reveal>
+                <h3 class="card__title">Odin Recipes</h3>
+                <p class="card__desc">The Odin Project — first foundations project. HTML fundamentals in practice.</p>
+                <a href="https://github.com/just-shane/odin-recipes" target="_blank" rel="noopener" class="card__link card__link--inline">GitHub ↗</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__left">
+                <span class="footer__brand">Shane</span>
+                <span class="footer__tagline">Manufacturing × Software × AI</span>
+            </div>
+            <div class="footer__right">
+                <a href="https://github.com/just-shane" target="_blank" rel="noopener" class="footer__link">GitHub</a>
+                <a href="https://stclairhosting.com" target="_blank" rel="noopener" class="footer__link">St. Clair Hosting</a>
+                <a href="https://stringforge.io" target="_blank" rel="noopener" class="footer__link">StringForge</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <span>&copy; 2026 Shane. Built with purpose.</span>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
