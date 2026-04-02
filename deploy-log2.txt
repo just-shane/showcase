@@ -1,0 +1,20 @@
+﻿Deploy via SFTP	Deploy via SFTP	∩╗┐2026-04-02T18:51:01.7620617Z ##[group]Run wlixcc/SFTP-Deploy-Action@v1.2.4
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7620934Z with:
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7621229Z   server: ***
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7621433Z   username: ***
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7621658Z   password: ***
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7621841Z   port: 22
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7622008Z   local_path: ./*
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7622239Z   remote_path: /home/j7nuc07fy7a0/public_html/
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7622511Z   sftp_only: true
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7622708Z   delete_remote_files: false
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7622928Z ##[endgroup]
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.7742062Z ##[command]/usr/bin/docker run --name fe3add834f961e72407f99d2da23c7159ccb_f9df3c --label 03fe3a --workdir /github/workspace --rm -e "INPUT_SERVER" -e "INPUT_USERNAME" -e "INPUT_PASSWORD" -e "INPUT_PORT" -e "INPUT_LOCAL_PATH" -e "INPUT_REMOTE_PATH" -e "INPUT_SFTP_ONLY" -e "INPUT_SSH_PRIVATE_KEY" -e "INPUT_SFTPARGS" -e "INPUT_DELETE_REMOTE_FILES" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "RUNNER_OS" -e "RUNNER_ARCH" -e "RUNNER_NAME" -e "RUNNER_ENVIRONMENT" -e "RUNNER_TOOL_CACHE" -e "RUNNER_TEMP" -e "RUNNER_WORKSPACE" -e "ACTIONS_RUNTIME_URL" -e "ACTIONS_RUNTIME_TOKEN" -e "ACTIONS_CACHE_URL" -e "ACTIONS_RESULTS_URL" -e "ACTIONS_ORCHESTRATION_ID" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work/_temp":"/github/runner_temp" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" -v "/home/runner/work/_temp/_runner_file_commands":"/github/file_commands" -v "/home/runner/work/showcase/showcase":"/github/workspace" 03fe3a:dd834f961e72407f99d2da23c7159ccb  "***" "***" "22" "" "./*" "/home/j7nuc07fy7a0/public_html/" "true" "" "false" "***"
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:01.9255455Z use sshpass
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.0856524Z (1/1) Installing sshpass (1.06-r0)
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.1333456Z Executing busybox-1.32.1-r9.trigger
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.1402337Z OK: 12 MiB in 24 packages
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.1757996Z Connection via sftp protocol only, skip the command to create a directory
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.1758662Z SFTP Start
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:02.3133693Z Warning: Permanently added '***' (ECDSA) to the list of known hosts.
+Deploy via SFTP	Deploy via SFTP	2026-04-02T18:51:06.0526844Z Permission denied, please try again.

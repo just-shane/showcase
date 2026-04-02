@@ -7,20 +7,23 @@ on:
 
 jobs:
   deploy:
-    name: Deploy via SFTP
+    name: Deploy via FTP
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Deploy via SFTP
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      - name: Deploy via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.SFTP_HOST }}
           username: ${{ secrets.SFTP_USER }}
           password: ${{ secrets.SFTP_PASS }}
-          port: 22
-          local_path: './*'
-          remote_path: '/home/j7nuc07fy7a0/public_html/'
-          sftp_only: true
+          port: 21
+          protocol: ftp
+          server-dir: /public_html/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            deploy-log*.txt
